@@ -1,0 +1,75 @@
+{
+  "contextoEstrategico": "Tras el proyecto Manhattan y el uso de armas nucleares en agosto de 1945, la dirección soviética reorganizó el programa nuclear bajo la dirección científica de Ígor Kurchátov e Yuli Jaritón (Arzamás-16 / Sarov). El objetivo fue romper el monopolio atómico en tiempo récord y establecer una doctrina de disuasión mutua.",
+  "hitosMilitares": [
+    {
+      "id": "def-1949",
+      "anio": "1949",
+      "codigoProyecto": "RDS-1 • «Primer Relámpago»",
+      "titulo": "Fin del Monopolio Atómico en Semipalátinsk",
+      "lugar": "Polígono de Pruebas de Semipalátinsk (RSS de Kazajistán)",
+      "protagonistas": "Ígor Kurchátov, Yuli Jaritón y Gueorgui Fliórov",
+      "resumen": "El 29 de agosto de 1949 la URSS detonó con éxito su primer dispositivo de fisión de plutonio-239 por implosión (22 kilotones), varios años antes de lo estimado por la inteligencia occidental, poniendo fin al monopolio nuclear estadounidense.",
+      "adjunto": {
+        "codigoArchivo": "DEF-RDS1-1949",
+        "ruta": "./assets/img/defensa/1949-rds1.jpg",
+        "pieFoto": "Columna y hongo nuclear de la prueba RDS-1 («Primer Relámpago») en Semipalátinsk, 29 de agosto de 1949."
+      }
+    },
+    {
+      "id": "def-1953",
+      "anio": "1953",
+      "codigoProyecto": "RDS-6s • Diseño «Sloika»",
+      "titulo": "Primera Bomba Termonuclear Transportable",
+      "lugar": "Arzamás-16 / Semipalátinsk",
+      "protagonistas": "Andréi Sájarov, Vitali Gínzburg e Yákov Zeldóvich",
+      "resumen": "A diferencia del dispositivo experimental estadounidense 'Ivy Mike' (un edificio criogénico no transportable), el diseño 'Sloika' (hojaldre) alternaba capas de uranio y deuteruro de litio-6 sólido, logrando una bomba termonuclear aerotransportable de 400 kilotones el 12 de agosto de 1953.",
+      "adjunto": {
+        "codigoArchivo": "DEF-RDS6-1953",
+        "ruta": "./assets/img/defensa/1953-rds6s.jpg",
+        "pieFoto": "Carcasa balística sobre carro de transporte de los primeros dispositivos nucleares soviéticos."
+      }
+    },
+    {
+      "id": "def-1955",
+      "anio": "1955",
+      "codigoProyecto": "RDS-37 • Implosión por Radiación",
+      "titulo": "Dominio de la Fusión Termonuclear de Dos Etapas",
+      "lugar": "Polígono de Semipalátinsk",
+      "protagonistas": "Andréi Sájarov, Yákov Zeldóvich y Yuri Trútnev",
+      "resumen": "El 22 de noviembre de 1955 se ensayó con éxito el primer dispositivo termonuclear soviético de dos etapas basado en compresión por radiación de rayos X (1.6 megatones), consolidando la capacidad de escalar rendimientos termonucleares de forma eficiente.",
+      "adjunto": {
+        "codigoArchivo": "DEF-RDS37-1955",
+        "ruta": "./assets/img/defensa/1955-rds37.jpg",
+        "pieFoto": "Cuerpo aerodinámico y conjunto estabilizador trasero de bomba termonuclear soviética de alta potencia."
+      }
+    },
+    {
+      "id": "def-1958",
+      "anio": "1958",
+      "codigoProyecto": "Proyecto 627 • K-3 «Leninski Komsomol»",
+      "titulo": "Primer Submarino de Propulsión Nuclear Soviético",
+      "lugar": "Astilleros de Severodvinsk (Mar Blanco)",
+      "protagonistas": "Vladímir Peregúdov y Nikolái Dollezhál",
+      "resumen": "Equipado con dos reactores de agua a presión VM-A, el submarino K-3 inauguró la flota submarina nuclear soviética (y alcanzó el Polo Norte sumergido en 1962), garantizando capacidad de segundo golpe y supervivencia estratégica en los océanos.",
+      "adjunto": {
+        "codigoArchivo": "DEF-K3-1958",
+        "ruta": "./assets/img/defensa/1958-submarino-k3.jpg",
+        "pieFoto": "El submarino nuclear soviético K-3 Leninski Komsomol navegando en superficie durante sus pruebas navales."
+      }
+    },
+    {
+      "id": "def-1961",
+      "anio": "1961",
+      "codigoProyecto": "AN602 • «Bomba del Zar» (50 Mt)",
+      "titulo": "Prueba Termonuclear de Máxima Potencia y Tratado de 1963",
+      "lugar": "Archipiélago de Nueva Zembla (Ártico)",
+      "protagonistas": "Ígor Kurchátov (fase inicial), Andréi Sájarov, Víktor Adámski y Yuri Babáyev",
+      "resumen": "Detonada el 30 de octubre de 1961 con una potencia reducida deliberadamente de 100 Mt a 50 Mt (sustituyendo el envoltorio de uranio por plomo para reducir en 97 % la lluvia radiactiva). Demostró el límite práctico de las armas termonucleares y condujo directamente a la firma del Tratado de Prohibición Parcial de Ensayos Nucleares en 1963.",
+      "adjunto": {
+        "codigoArchivo": "DEF-AN602-1961",
+        "ruta": "./assets/img/defensa/1961-an602.jpg",
+        "pieFoto": "Resplandor y nube de hongo de la detonación termonuclear AN602 (50 Mt) sobre Nueva Zembla, 30 de octubre de 1961."
+      }
+    }
+  ]
+}

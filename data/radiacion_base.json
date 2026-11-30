@@ -1,0 +1,86 @@
+{
+  "barreras": [
+    { "id": "papel", "nombre": "Papel", "grosor": "0.1 mm", "color": "#FAF6EA" },
+    { "id": "aluminio", "nombre": "Aluminio", "grosor": "5 mm", "color": "#9E9E9E" },
+    { "id": "plomo", "nombre": "Plomo", "grosor": "10 cm", "color": "#37474F" },
+    { "id": "agua", "nombre": "Agua / Hormigón", "grosor": "2 m", "color": "#1565C0" }
+  ],
+  "magnitudes": [
+    {
+      "id": "mag-bq",
+      "simbolo": "Bq",
+      "nombre": "Becquerel (Actividad)",
+      "definicion": "Mide la tasa de desintegración de una fuente radiactiva: 1 Bq equivale exactamente a 1 núcleo atómico desintegrándose por segundo (sustituyó al antiguo Curio, 1 Ci = 3.7 × 10¹⁰ Bq)."
+    },
+    {
+      "id": "mag-gy",
+      "simbolo": "Gy",
+      "nombre": "Gray (Dosis Absorbida)",
+      "definicion": "Mide la energía física depositada por la radiación ionizante por kilogramo de materia irradiada: 1 Gy = 1 Julio/kg (100 rad)."
+    },
+    {
+      "id": "mag-sv",
+      "simbolo": "Sv",
+      "nombre": "Sievert (Dosis Equivalente)",
+      "definicion": "Evalúa el daño biológico real en tejidos humanos multiplicando los Grays por el factor de ponderación de cada radiación (WR = 1 para gamma/beta; WR = 20 para partículas alfa)."
+    }
+  ],
+  "tipos": [
+    {
+      "id": "alfa",
+      "simbolo": "α",
+      "nombre": "Radiación Alfa",
+      "ecuacion": "²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He²⁺ (α)",
+      "energiaTipica": "4 a 9 MeV",
+      "naturaleza": "Núcleo de Helio-4 (2 protones + 2 neutrones) expulsado por efecto túnel cuántico",
+      "carga": "+2e",
+      "alcanceAire": "3 a 5 cm",
+      "detenidaEn": 1,
+      "colorHaz": "#CD0000",
+      "descripcion": "Al poseer gran masa (≈ 4 uma) y doble carga positiva, pierde su energía cinética rápidamente ionizando miles de átomos en pocos micrómetros de tejido. Una hoja de papel o la capa córnea de la piel la detienen por completo, pero por inhalación o ingestión resulta altamente radiotóxica.",
+      "ejemploIsotopo": "Radio-226 / Polonio-210 / Americio-241"
+    },
+    {
+      "id": "beta",
+      "simbolo": "β",
+      "nombre": "Radiación Beta",
+      "ecuacion": "¹³⁷₅₅Cs → ¹³⁷₅₆Ba* + e⁻ (β⁻) + ν̄ₑ",
+      "energiaTipica": "0.02 a 3.5 MeV (espectro continuo)",
+      "naturaleza": "Electrón (β⁻) o positrón (β⁺) generado por la transformación de un nucleón vía interacción nuclear débil",
+      "carga": "-1e / +1e",
+      "alcanceAire": "Hasta 3 – 10 metros",
+      "detenidaEn": 2,
+      "colorHaz": "#B38F00",
+      "descripcion": "Mucho más ligera y veloz que la partícula alfa. Atraviesa el papel y las capas superficiales de la piel, pero una lámina de aluminio de unos milímetros o metacrilato basta para frenarla sin generar radiación secundaria de frenado (Bremsstrahlung) excesiva.",
+      "ejemploIsotopo": "Estroncio-90 / Cesio-137 / Yodo-131"
+    },
+    {
+      "id": "gamma",
+      "simbolo": "γ",
+      "nombre": "Radiación Gamma",
+      "ecuacion": "⁶⁰₂₈Ni* → ⁶⁰₂₈Ni + γ (1.17 MeV) + γ (1.33 MeV)",
+      "energiaTipica": "100 keV a > 10 MeV",
+      "naturaleza": "Fotón electromagnético de alta frecuencia emitido durante la desexcitación de un núcleo hijo",
+      "carga": "0 (neutra)",
+      "alcanceAire": "Cientos de metros (atenuación exponencial)",
+      "detenidaEn": 3,
+      "colorHaz": "#E65100",
+      "descripcion": "Al carecer de masa y carga eléctrica, interactúa mediante efecto fotoeléctrico, dispersión Compton y creación de pares. No tiene un alcance máximo fijo, sino una capa hemirreductora; requiere materiales densos y de alto número atómico (Z) como plomo o acero.",
+      "ejemploIsotopo": "Cobalto-60 / Tecnecio-99m"
+    },
+    {
+      "id": "cherenkov",
+      "simbolo": "ν > c/n",
+      "nombre": "Radiación Vavílov-Cherenkov",
+      "ecuacion": "cos θ = 1 / (β · n)   [donde β = v/c > 1/n]",
+      "energiaTipica": "2 a 5 eV (espectro visible azul-violeta y UV)",
+      "naturaleza": "Frente de onda electromagnético coherente emitido por polarización asimétrica de un medio dieléctrico",
+      "carga": "Fotones visibles / UV",
+      "alcanceAire": "Solo ocurre en medios transparentes con índice de refracción n > 1",
+      "detenidaEn": 4,
+      "colorHaz": "#0066CC",
+      "descripcion": "Descubierta en Leningrado en 1934 por Pável Cherenkov y Serguéi Vavílov, y formulada teóricamente por Iliá Frank e Ígor Tamm. Cuando una partícula beta viaja en agua (n ≈ 1.33) más rápido que c/n (≈ 0.75c), emite un cono de luz azul intensa característico de las piscinas de reactores nucleares.",
+      "ejemploIsotopo": "Reactores de piscina (ej. Óbninsk / IRT-2000)"
+    }
+  ]
+}

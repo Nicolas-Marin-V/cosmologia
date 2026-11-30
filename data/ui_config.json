@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "codigoBoletin": "ДОКЛАД № 1954-АЭ",
+    "tituloPrincipal": "LA CIENCIA AL SERVICIO DEL PUEBLO",
+    "subtitulo": "Física Nuclear, Energía Civil, Medicina Atómica, Defensa y Protección Civil",
+    "lemaSuperior": "НАУКА НА СЛУЖБЕ НАРОДА • BOLETÍN TÉCNICO Y DIVULGATIVO",
+    "rutaEscudo": "./assets/img/escudo-atomico.png",
+    "altEscudo": "Emblema del Programa Nuclear Soviético",
+    "estadoRevision": "verificado",
+    "fechaRevision": "2026-11-29"
+  },
+  "navegacion": [
+    { "id": "fundamentos", "etiqueta": "01. Radiación" },
+    { "id": "reactor", "etiqueta": "02. Reactor Nuclear" },
+    { "id": "radioterapia", "etiqueta": "03. Radioterapia" },
+    { "id": "cronologia", "etiqueta": "04. Hitos Civiles" },
+    { "id": "defensa", "etiqueta": "05. Átomo y Defensa" },
+    { "id": "proteccion", "etiqueta": "06. Protección Civil" },
+    { "id": "archivo", "etiqueta": "07. Bibliografía" }
+  ],
+  "accesibilidad": {
+    "etiquetaFuente": "ESCALA:",
+    "reducirTexto": "Reducir tamaño de letra",
+    "restablecerTexto": "Tamaño estándar",
+    "aumentarTexto": "Aumentar tamaño de letra",
+    "temaClaro": "Modo Papel",
+    "temaOscuro": "Sala de Control"
+  },
+  "secciones": {
+    "fundamentos": {
+      "sello": "SECCIÓN I • FÍSICA FUNDAMENTAL",
+      "titulo": "Naturaleza Física de la Radiación Nuclear",
+      "introduccion": "Un núcleo atómico es inestable cuando su relación entre protones y neutrones excede la banda de estabilidad nuclear. Para alcanzar un estado energético mínimo, el núcleo se desintegra espontáneamente emitiendo partículas o fotones de alta energía.",
+      "etiquetaSelector": "Seleccione una emisión para inspeccionar su ecuación, energía y penetración:",
+      "etiquetaBlindaje": "Capacidad de frenado por barrera física:"
+    },
+    "reactor": {
+      "sello": "SECCIÓN II • CONSOLA DE INGENIERÍA ENERGÉTICA",
+      "titulo": "Funcionamiento Paso a Paso de un Reactor Nuclear",
+      "introduccion": "Opere las 4 etapas del ciclo de fisión controlada para observar cómo se modera el flujo neutrónico, se regula el factor de criticidad (k = 1) y se transforma el calor nuclear en electricidad."
+    },
+    "radioterapia": {
+      "sello": "SECCIÓN III • FÍSICA MÉDICA",
+      "titulo": "¿Cómo Funciona la Radioterapia?",
+      "introduccion": "La radioterapia utiliza haces controlados de radiación ionizante de alta energía para destruir células tumorales dañando su material genético, aprovechando que las células sanas poseen mayor capacidad de reparación del ADN entre sesiones."
+    },
+    "cronologia": {
+      "sello": "SECCIÓN IV • MEMORIA CIENTÍFICA",
+      "titulo": "Hitos Civiles de la Física Nuclear Soviética",
+      "introduccion": "Desde los descubrimientos teóricos en Leningrado hasta la conexión de la primera central nucleoeléctrica del mundo en Óbninsk y la síntesis de nuevos elementos en Dubná.",
+      "etiquetaFiltro": "Filtrar archivo por área:"
+    },
+    "defensa": {
+      "sello": "SECCIÓN V • EQUILIBRIO ESTRATÉGICO",
+      "titulo": "El Átomo como Defensa: Desarrollo Militar Soviético",
+      "introduccion": "Tras los bombardeos de Hiroshima y Nagasaki en 1945 y el monopolio atómico occidental, la Unión Soviética movilizó su capacidad científica e industrial para romper la asimetría estratégica y alcanzar la paridad nuclear."
+    },
+    "proteccion": {
+      "sello": "SECCIÓN VI • DEFENSA CIVIL (ГО СССР)",
+      "titulo": "Protocolo de Protección Civil tras un Ataque Nuclear",
+      "introduccion": "Instrucción operativa basada en los manuales de la Defensa Civil Soviética (Grazhdanskaya Oborona) para la supervivencia de la población civil ante un impacto nuclear y la posterior precipitación radiactiva."
+    },
+    "archivo": {
+      "sello": "SECCIÓN VII • DOCUMENTACIÓN",
+      "titulo": "Archivo Documental y Bibliografía",
+      "introduccion": "Registro verificado de publicaciones científicas, organismos internacionales y archivos históricos que respaldan las secciones de este boletín."
+    }
+  },
+  "piePagina": "BOLETÍN EDUCATIVO DE ACCESO LIBRE"
+}

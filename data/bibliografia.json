@@ -1,0 +1,64 @@
+{
+  "estadoRevision": "verificado",
+  "fechaRevision": "2026-11-29",
+  "grupos": [
+    {
+      "categoria": "Física Fundamental, Reactores y Aplicaciones Médicas",
+      "referencias": [
+        {
+          "codigo": "ARCH-01",
+          "titulo": "Óbninsk APS-1: Primera Central Nucleoeléctrica del Mundo (1954)",
+          "autor": "Organismo Internacional de Energía Atómica (IAEA — PRIS)",
+          "detalle": "Ficha técnica oficial del reactor AM-1 de Óbninsk (5 MWe), primer reactor de potencia conectado a una red eléctrica nacional el 27 de junio de 1954.",
+          "etiquetaEnlace": "Consultar registro en IAEA PRIS",
+          "url": "https://pris.iaea.org/PRIS/CountryStatistics/ReactorDetails.aspx?current=477"
+        },
+        {
+          "codigo": "MED-02",
+          "titulo": "Radiation Oncology Physics: A Handbook for Teachers and Students",
+          "autor": "Organismo Internacional de Energía Atómica (IAEA)",
+          "detalle": "Manual de referencia internacional sobre dosimetría clínica, teleterapia con Cobalto-60, aceleradores lineales y radiobiología del ADN.",
+          "etiquetaEnlace": "Descargar manual oficial IAEA",
+          "url": "https://www.iaea.org/publications/7086/radiation-oncology-physics"
+        },
+        {
+          "codigo": "ARCH-03",
+          "titulo": "Premio Nobel de Física 1958: Efecto Vavílov-Cherenkov",
+          "autor": "The Nobel Prize Foundation",
+          "detalle": "Documentación oficial y conferencias Nobel de Pável Cherenkov, Iliá Frank e Ígor Tamm por el descubrimiento e interpretación de la radiación Cherenkov.",
+          "etiquetaEnlace": "Leer archivo oficial Nobel 1958",
+          "url": "https://www.nobelprize.org/prizes/physics/1958/summary/"
+        }
+      ]
+    },
+    {
+      "categoria": "Aceleradores, Elementos Superpesados e Historia Estratégica",
+      "referencias": [
+        {
+          "codigo": "ARCH-04",
+          "titulo": "Joint Institute for Nuclear Research (JINR Dubná) — Historia y Sincrofasotrón",
+          "autor": "Instituto Central de Investigaciones Nucleares (JINR)",
+          "detalle": "Archivo histórico sobre la fundación de Dubná en 1956, el sincrofasotrón de Vladímir Véksler y la síntesis de elementos superpesados.",
+          "etiquetaEnlace": "Visitar archivo histórico del JINR",
+          "url": "https://www.jinr.ru/jinr-history-en/"
+        },
+        {
+          "codigo": "REF-05",
+          "titulo": "Discovery of the Elements with Atomic Numbers 113, 115, 117 and 118",
+          "autor": "IUPAC / IUPAP Joint Working Party & Yu. Ts. Oganessian et al.",
+          "detalle": "Informe técnico de validación internacional que reconoce la síntesis de los elementos superpesados en el Laboratorio Fliórov de Dubná.",
+          "etiquetaEnlace": "Consultar informe oficial IUPAC",
+          "url": "https://iupac.org/discovery-and-assignment-of-elements-with-atomic-numbers-113-115-117-and-118/"
+        },
+        {
+          "codigo": "DEF-06",
+          "titulo": "Treaty Banning Nuclear Weapon Tests in the Atmosphere, in Outer Space and Under Water (1963)",
+          "autor": "United Nations Office for Disarmament Affairs (UNODA)",
+          "detalle": "Texto y contexto histórico del Tratado de Moscú de 1963 firmado tras alcanzar el equilibrio termonuclear entre la URSS y EE. UU.",
+          "etiquetaEnlace": "Consultar tratado en archivo ONU",
+          "url": "https://treaties.unoda.org/t/test_ban"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+:root {
+  /* Paleta Papel de Archivo Envejecido (Más amarillento) */
+  --bg-primary: #ECE1C3;
+  --bg-secondary: #E0D1AA;
+  --bg-elevated: #F5EED8;
+  --text-primary: #181715;
+  --text-secondary: #464035;
+  --text-inverse: #F5EED8;
+
+  /* Colores Oficiales Bandera Soviética */
+  --soviet-red: #CD0000;
+  --soviet-red-dark: #990000;
+  --soviet-gold: #FFD900;
+  --soviet-gold-ink: #9A7B00;
+  --soviet-gold-bg: rgba(255, 217, 0, 0.22);
+  --accent-cherenkov: #0066CC;
+
+  /* Estructuras y Bordes */
+  --border-heavy: #181715;
+  --border-subtle: #B5A47E;
+  --shadow-brutal: 4px 4px 0px #181715;
+
+  /* Tipografía Máquina de Escribir */
+  --font-typewriter: "Courier Prime", "Courier New", "Liberation Mono", "Nimbus Mono L", monospace;
+}
+
+/* Modo Sala de Control (Oscuro / Alto Contraste) */
+html.theme-dark {
+  --bg-primary: #131210;
+  --bg-secondary: #1D1B18;
+  --bg-elevated: #25231E;
+  --text-primary: #F2ECDC;
+  --text-secondary: #C2B9A3;
+  --text-inverse: #131210;
+
+  --soviet-red: #E60000;
+  --soviet-red-dark: #B30000;
+  --soviet-gold: #FFD900;
+  --soviet-gold-ink: #FFD900;
+  --soviet-gold-bg: rgba(255, 217, 0, 0.16);
+  --accent-cherenkov: #38BDF8;
+
+  --border-heavy: #FFD900;
+  --border-subtle: #4D473B;
+  --shadow-brutal: 4px 4px 0px #FFD900;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-typewriter);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.65;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  background-image: radial-gradient(var(--border-subtle) 0.8px, transparent 0.8px);
+  background-size: 18px 18px;
+}
+
+/* Tarjetas Estructurales */
+.brutal-card {
+  background-color: var(--bg-elevated);
+  border: 2px solid var(--border-heavy);
+  box-shadow: var(--shadow-brutal);
+}
+
+.brutal-card-subtle {
+  background-color: var(--bg-secondary);
+  border: 1.5px solid var(--border-heavy);
+}
+
+.gold-rule {
+  border-top: 3px double var(--soviet-gold-ink);
+}
+
+.stamp-badge {
+  display: inline-block;
+  border: 2px solid var(--soviet-red);
+  color: var(--soviet-red);
+  padding: 0.15rem 0.55rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  transform: rotate(-1.5deg);
+}
+
+.gold-tag {
+  background-color: var(--soviet-gold-bg);
+  border: 1.5px solid var(--soviet-gold-ink);
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+/* Botones Táctiles Accesibles */
+.btn-soviet {
+  border: 2px solid var(--border-heavy);
+  background-color: var(--bg-elevated);
+  color: var(--text-primary);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: all 0.12s ease;
+}
+
+.btn-soviet:hover,
+.btn-soviet:focus-visible {
+  background-color: var(--soviet-gold);
+  color: #181715;
+  outline: 2px solid var(--soviet-red);
+  outline-offset: 2px;
+}
+
+.btn-soviet.active {
+  background-color: var(--soviet-red);
+  color: var(--soviet-gold);
+  border-color: var(--border-heavy);
+}
+
+/* Adjunto Fotográfico Analógico (Estilo Archivo) */
+.analog-attachment {
+  position: relative;
+  background-color: #FAF6EA;
+  color: #181715;
+  border: 1.5px solid #181715;
+  padding: 0.65rem 0.65rem 0.85rem 0.65rem;
+  box-shadow: 3px 4px 8px rgba(0, 0, 0, 0.22);
+  transform: rotate(0.8deg);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.analog-attachment:hover {
+  transform: rotate(0deg) scale(1.015);
+  box-shadow: 5px 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Clip metálico superior en CSS puro */
+.analog-clip {
+  position: absolute;
+  top: -10px;
+  right: 18px;
+  width: 14px;
+  height: 28px;
+  border: 2.5px solid #5C5B57;
+  border-radius: 8px;
+  background: transparent;
+  z-index: 10;
+  box-shadow: 1px 1px 0px rgba(255, 255, 255, 0.6);
+}
+
+.analog-photo {
+  filter: sepia(0.28) contrast(1.06) brightness(0.96);
+  transition: filter 0.25s ease;
+}
+
+.analog-attachment:hover .analog-photo {
+  filter: sepia(0.08) contrast(1.03) brightness(1);
+}
+
+/* Efecto Visual Radiación Cherenkov */
+@keyframes cherenkovPulse {
+  0%, 100% { opacity: 0.75; filter: drop-shadow(0 0 6px var(--accent-cherenkov)); }
+  50% { opacity: 1; filter: drop-shadow(0 0 14px var(--accent-cherenkov)); }
+}
+
+.cherenkov-glow {
+  animation: cherenkovPulse 2.4s infinite ease-in-out;
+}
+
+[x-cloak] {
+  display: none !important;
+}

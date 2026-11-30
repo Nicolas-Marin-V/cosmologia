@@ -1,0 +1,136 @@
+{
+  "manualCodigo": "ИНСТРУКЦИЯ ГО СССР • MANUAL DE DEFENSA CIVIL",
+  "reglaOro": "REGLA DE LOS 7–10: La tasa de radiación por lluvia radiactiva cae aproximadamente un 90 % cada vez que el tiempo transcurrido tras la detonación se multiplica por 7 (a las 7 h queda el 10 %; a las 49 h queda el 1 %).",
+  "escalaDosis": {
+    "titulo": "Escala de Dosis Equivalente: Objetos Cotidianos vs. Umbral de Daño Biológico",
+    "introduccion": "La radiación ionizante forma parte natural del entorno terrestre y cósmico. El daño biológico depende tanto de la dosis acumulada (en milisieverts, mSv, o Sieverts, Sv) como de la rapidez con la que se recibe.",
+    "niveles": [
+      {
+        "id": "dosis-platano",
+        "valor": "0.0001 mSv (0.1 µSv)",
+        "titulo": "Ingerir un plátano (Potasio-40 natural)",
+        "estado": "INOCUO • FONDO NATURAL",
+        "nivelRiesgo": 1,
+        "comparacion": "Equivale a 10 minutos de radiación de fondo natural terrestre. El isótopo natural K-40 presente en alimentos ricos en potasio se elimina homeostáticamente sin acumularse."
+      },
+      {
+        "id": "dosis-rx",
+        "valor": "0.02 a 0.1 mSv",
+        "titulo": "Radiografía de tórax o vuelo transatlántico",
+        "estado": "INOCUO • USO DIAGNÓSTICO",
+        "nivelRiesgo": 2,
+        "comparacion": "Un vuelo de 8 horas a 11 km de altitud expone al pasajero a ≈ 0.04 mSv de rayos cósmicos, equivalente a dos radiografías simples de tórax."
+      },
+      {
+        "id": "dosis-anual",
+        "valor": "2.4 mSv / año",
+        "titulo": "Radiación natural promedio mundial y límite civil (1 mSv extra)",
+        "estado": "SEGURO • ESTÁNDAR INTERNACIONAL",
+        "nivelRiesgo": 3,
+        "comparacion": "Dosis anual normal que recibe cualquier ser humano por radón ambiental, rayos cósmicos y corteza terrestre. El límite regulatorio adicional para público general es de 1 mSv/año (y 20 mSv/año para trabajadores nucleares)."
+      },
+      {
+        "id": "dosis-tac",
+        "valor": "10 a 20 mSv",
+        "titulo": "Tomografía computarizada (TAC) de cuerpo completo",
+        "estado": "BAJO • SUPERVISION MÉDICA",
+        "nivelRiesgo": 4,
+        "comparacion": "Equivale a entre 4 y 8 años de radiación de fondo natural recibidos en segundos. No produce síntomas clínicos inmediatos; los mecanismos celulares reparan el ADN."
+      },
+      {
+        "id": "dosis-umbral",
+        "valor": "100 mSv (0.1 Sv)",
+        "titulo": "Umbral mínimo con incremento estadístico detectable",
+        "estado": "PRECAUCIÓN • LÍMITE DE EMERGENCIA",
+        "nivelRiesgo": 5,
+        "comparacion": "Por debajo de 100 mSv en exposición aguda no se observan síntomas clínicos agudos. Es el límite máximo permitido para personal de rescate en emergencias radiológicas."
+      },
+      {
+        "id": "dosis-aguda-leve",
+        "valor": "500 – 1.000 mSv (0.5 – 1 Sv)",
+        "titulo": "Inicio del Síndrome de Irradiación Aguda (SIA leve)",
+        "estado": "DAÑINO • ALTERACIÓN HEMATOLÓGICA",
+        "nivelRiesgo": 6,
+        "comparacion": "Recibida en pocas horas, provoca descenso temporal de glóbulos blancos (linfocitos), náuseas pasajeras y fatiga. Requiere aislamiento hospitalario y seguimiento hematológico, con alta tasa de recuperación."
+      },
+      {
+        "id": "dosis-critica",
+        "valor": "4.000 – 5.000 mSv (4 – 5 Sv)",
+        "titulo": "Dosis Letal Media (DL 50/30)",
+        "estado": "CRÍTICO • DAÑO SEVERO A MÉDULA ÓSEA",
+        "nivelRiesgo": 7,
+        "comparacion": "Dosis aguda de cuerpo entero que resulta mortal para el 50 % de los expuestos en 30 días si no reciben trasplante de médula ósea, antibióticos y soporte médico intensivo."
+      },
+      {
+        "id": "dosis-letal",
+        "valor": "> 8.000 – 10.000 mSv (> 8 – 10 Sv)",
+        "titulo": "Síndrome Gastrointestinal y Neurovascular Agudo",
+        "estado": "LETAL • FALLO MULTIORGÁNICO",
+        "nivelRiesgo": 8,
+        "comparacion": "Destrucción irreversible de las células madre de la médula ósea y del epitelio intestinal; letal en pocos días o semanas incluso con cuidados intensivos."
+      }
+    ]
+  },
+  "fases": [
+    {
+      "id": "fase-1",
+      "tiempo": "0 – 15 SEG",
+      "titulo": "Señal «¡Alarma Atómica!» y Destello",
+      "codigoAlerta": "ALERTA ROJA • ONDA DE CHOQUE",
+      "zonaActiva": 1,
+      "factorRiesgo": "Radiación térmica (luz cegadora) y onda expansiva supersónica",
+      "accionInmediata": "No mirar jamás hacia el destello luminoso. Lanzarse de inmediato al suelo boca abajo con los pies apuntando hacia el epicentro, cubriendo cabeza, cuello y manos con el cuerpo o ropa gruesa para evitar quemaduras térmicas y proyección de vidrios.",
+      "pasos": [
+        "Alejarse al instante de ventanas, fachadas acristaladas y estructuras ligeras.",
+        "Mantener la boca ligeramente entreabierta y tapar los oídos para equilibrar la presión de la onda de choque.",
+        "Una vez pasada la primera onda sonora/expansiva (10 a 30 segundos), desplazarse rápidamente hacia un refugio subterráneo, sótano profundo o estación de metro."
+      ],
+      "equipamiento": "Refugio colectivo (Убежище), metro subterráneo o zanja cubierta"
+    },
+    {
+      "id": "fase-2",
+      "tiempo": "15 – 45 MIN",
+      "titulo": "Aislamiento antes de la Lluvia Radiactiva",
+      "codigoAlerta": "ALERTA ÁMBAR • FALL-OUT TEMPRANO",
+      "zonaActiva": 2,
+      "factorRiesgo": "Precipitación de partículas radiactivas (polvo y ceniza arrastrados por el viento)",
+      "accionInmediata": "Dispone de entre 10 y 30 minutos antes de que el polvo radiactivo comience a caer desde la nube de hongo. Entre en el edificio de hormigón o ladrillo más sólido disponible y diríjase al sótano o al núcleo central interior.",
+      "pasos": [
+        "Apagar de inmediato sistemas de ventilación, aire acondicionado y calefacción por aire.",
+        "Sellar marcos de ventanas, puertas y rejillas con cinta adhesiva, trapos húmedos o plástico.",
+        "Colocar la mayor masa posible de hormigón, tierra o ladrillo entre el exterior y su cuerpo (un sótano de hormigón reduce la dosis externa en más de un 95 %)."
+      ],
+      "equipamiento": "Respirador antigás GP-5 o mascarilla multicapa humedecida (PTM-1)"
+    },
+    {
+      "id": "fase-3",
+      "tiempo": "1 – 6 HORAS",
+      "titulo": "Descontaminación y Bloqueo Tiroideo",
+      "codigoAlerta": "PROTOCOLO MÉDICO • BOTIQUÍN AI-2",
+      "zonaActiva": 3,
+      "factorRiesgo": "Contaminación externa en piel/ropa e irradiación interna por inhalación o ingestión",
+      "accionInmediata": "Si estuvo expuesto al polvo exterior, retire con cuidado la capa exterior de ropa antes de entrar en la zona limpia del refugio (elimina hasta el 90 % de la contaminación superficial) y guárdela en bolsas selladas.",
+      "pasos": [
+        "Lavar rostro, manos, cuello y cabello con agua limpia y jabón neutro sin frotar con fuerza ni rascar la piel (para no abrir microlesiones).",
+        "Administrar profilaxis de Yoduro de Potasio (KI) únicamente bajo indicación oficial para saturar la glándula tiroides y bloquear la absorción de Yodo-131.",
+        "Sintonizar la radio de ondas medias/largas alimentada por baterías para recibir los partes de radiación del Estado Mayor de Defensa Civil."
+      ],
+      "equipamiento": "Botiquín individual AI-2 (Аптечка индивидуальная) y radio a pilas"
+    },
+    {
+      "id": "fase-4",
+      "tiempo": "48+ HORAS",
+      "titulo": "Dosimetría y Evacuación Regulada",
+      "codigoAlerta": "FASE DE CONTROL • DOSIMETRÍA",
+      "zonaActiva": 4,
+      "factorRiesgo": "Isótopos de vida media intermedia (Cesio-137 y Estroncio-90) en suelo y agua",
+      "accionInmediata": "Permanecer en el refugio un mínimo de 48 horas hasta que el decaimiento radiactivo reduzca la tasa de exposición exterior a niveles tolerables y las patrullas de reconocimiento dosimétrico tracen corredores seguros.",
+      "pasos": [
+        "Consumir exclusivamente agua embotellada o almacenada en recipientes herméticos y alimentos enlatados (limpiando el exterior de las latas antes de abrirlas).",
+        "Verificar los niveles de radiación ambiental mediante radiómetros/dosímetros (ej. serie DP-5V / ДП-5В) antes de autorizar salidas breves.",
+        "Evacuar la zona contaminada siguiendo estrictamente las rutas señalizadas con banderines de control dosimétrico."
+      ],
+      "equipamiento": "Radiómetro-roentgenómetro DP-5V y reservas herméticas"
+    }
+  ]
+}

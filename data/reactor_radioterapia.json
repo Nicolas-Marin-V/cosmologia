@@ -1,0 +1,69 @@
+{
+  "reactor": {
+    "ecuacionCentral": "²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3 ¹₀n + ≈ 200 MeV",
+    "subtituloTecnico": "Principio de Fisión Nuclear Controlada y Ciclo Termodinámico",
+    "planoSeccional": {
+      "sello": "DOCUMENTACIÓN DE INGENIERÍA",
+      "titulo": "Arquitectura Interna y Blindaje Biológico del Núcleo",
+      "descripcion": "El núcleo del reactor opera alojado dentro de una vasija de presión de acero al carbono revestida internamente de acero inoxidable, rodeada por un reflector de neutrones y un blindaje biológico de hormigón de alta densidad. Esta disposición contiene la radiación ionizante, dirige el flujo térmico hacia los intercambiadores de calor y permite insertar verticalmente las barras de control por gravedad o accionamiento electromecánico."
+    },
+    "imagen": {
+      "codigoArchivo": "ESQ-REACTOR-01",
+      "ruta": "./assets/img/secciones/reactor-esquema.png",
+      "pieFoto": "Corte transversal técnico de un reactor nuclear: vasija de presión, reflector, canales de combustible y barras de control."
+    },
+    "componentes": [
+      {
+        "numero": "01",
+        "titulo": "Combustible Nuclear (Fisión Inducida)",
+        "detalle": "Pastillas de dióxido de uranio (UO₂) enriquecido al 3–5 % en Uranio-235. Al absorber un neutrón térmico, el núcleo se vuelve inestable y se divide en dos fragmentos más ligeros, liberando unos 200 MeV de energía cinética (calor) y 2 o 3 neutrones nuevos."
+      },
+      {
+        "numero": "02",
+        "titulo": "Moderador Neutrónico",
+        "detalle": "Los neutrones nacen muy rápidos (≈ 2 MeV) y tienen baja probabilidad de fisionar otros núcleos de U-235. El moderador (agua ligera, agua pesada o grafito de alta pureza, como en el reactor de Óbninsk) los frena mediante choques elásticos hasta energías térmicas (≈ 0.025 eV)."
+      },
+      {
+        "numero": "03",
+        "titulo": "Barras de Control (Factor k = 1)",
+        "detalle": "Barras fabricadas con materiales de altísima sección eficaz de captura neutrónica (carburo de boro, cadmio o hafnio). Al introducirse o extraerse del núcleo absorben neutrones excedentes para mantener el factor de multiplicación efectivo exactamente en k = 1 (estado crítico estacionario)."
+      },
+      {
+        "numero": "04",
+        "titulo": "Refrigerante y Turbina de Vapor",
+        "detalle": "Un fluido refrigerante extrae el calor generado en el núcleo y lo transfiere a un generador de vapor. El vapor a alta presión mueve los álabes de una turbina acoplada a un alternador eléctrico, sin emitir gases de efecto invernadero."
+      }
+    ]
+  },
+  "radioterapia": {
+    "ecuacionCentral": "H₂O + γ/e⁻ → H₂O⁺ + e⁻ₐq  →  •OH (Radical Hidroxilo) + ADN → Rotura Doble Cadena",
+    "subtituloTecnico": "Mecanismo Radiobiológico y Física Médica Oncológica",
+    "imagen": {
+      "codigoArchivo": "ESQ-MED-02",
+      "ruta": "./assets/img/secciones/radioterapia-esquema.png",
+      "pieFoto": "Diagrama seccional de un cabezal de teleterapia gamma: cápsula radiactiva blindada y sistema colimador del haz hacia el tejido."
+    },
+    "mecanismos": [
+      {
+        "numero": "01",
+        "titulo": "Acción Directa e Indirecta sobre el ADN",
+        "detalle": "La radiación ionizante (fotones de alta energía o electrones) rompe directamente los enlaces fosfodiéster del ADN tumoral (30 %) o ioniza moléculas de agua intracelular generando radicales libres hidroxilo (•OH) que dañan ambas hebras del ADN (70 %), impidiendo la mitosis celular."
+      },
+      {
+        "numero": "02",
+        "titulo": "Fraccionamiento de la Dosis",
+        "detalle": "La dosis total (medida en Grays, ej. 50–70 Gy) se divide en sesiones diarias pequeñas (1.8–2 Gy). Esto permite que los tejidos sanos circundantes reparen su ADN subletal entre sesiones, mientras que las células cancerosas, con mecanismos de reparación defectuosos, acumulan daño letal."
+      },
+      {
+        "numero": "03",
+        "titulo": "Teleterapia: De la Bomba de Cobalto-60 al LINAC",
+        "detalle": "Históricamente impulsada por fuentes encapsuladas de Cobalto-60 (que emiten rayos gamma de 1.17 y 1.33 MeV) y hoy ejecutada mediante aceleradores lineales médicos (LINAC) con colimadores multilámina que moldean el haz en 3D exactamente al contorno del tumor."
+      },
+      {
+        "numero": "04",
+        "titulo": "Braquiterapia Interna",
+        "detalle": "Colocación de microfuentes radiactivas selladas (Iridio-192, Yodo-125 o Cesio-137) directamente dentro o junto al tejido tumoral, entregando una dosis muy alta localizada con caída abrupta de radiación en los órganos sanos vecinos."
+      }
+    ]
+  }
+}

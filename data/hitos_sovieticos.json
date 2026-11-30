@@ -1,0 +1,103 @@
+{
+  "categorias": [
+    "Todas",
+    "Teoría Fundamental",
+    "Energía Civil",
+    "Aceleradores y Síntesis"
+  ],
+  "hitos": [
+    {
+      "id": "hito-1934",
+      "anio": "1934",
+      "titulo": "Descubrimiento de la Radiación Vavílov-Cherenkov",
+      "categoria": "Teoría Fundamental",
+      "lugar": "Instituto de Física Lébedev (FIAN), Leningrado",
+      "protagonistas": "Pável Cherenkov, Serguéi Vavílov, Iliá Frank e Ígor Tamm",
+      "resumen": "Observación experimental y formulación teórica de la luminiscencia azul emitida cuando partículas cargadas superan la velocidad de fase de la luz en un medio transparente. Este fenómeno se convirtió en la base de los detectores modernos de partículas de alta energía en todo el mundo (Premio Nobel de Física en 1958).",
+      "adjunto": {
+        "codigoArchivo": "FOTO-FIAN-1934",
+        "ruta": "./assets/img/hitos/1934-cherenkov.jpg",
+        "pieFoto": "Investigadores del Instituto de Física Lébedev (FIAN) operando equipos de medición y detección electrónica."
+      }
+    },
+    {
+      "id": "hito-1937-tamm",
+      "anio": "1937",
+      "titulo": "Formulación Teórica de la Radiación Cherenkov y Física Nuclear",
+      "categoria": "Teoría Fundamental",
+      "lugar": "Instituto de Física Lébedev (FIAN), Moscú",
+      "protagonistas": "Ígor Tamm e Iliá Frank",
+      "resumen": "Ígor Tamm e Iliá Frank desarrollaron la explicación electrodinámica clásica y cuántica del efecto Vavílov-Cherenkov, demostrando cómo una partícula cargada que viaja más rápido que la luz en un medio dieléctrico emite radiación coherente. Tamm lideró además investigaciones fundamentales sobre confinamiento magnético de plasma.",
+      "adjunto": {
+        "codigoArchivo": "FOTO-TAMM-1958",
+        "ruta": "./assets/img/hitos/1940-fliorov-petrzhak.jpg",
+        "pieFoto": "El físico teórico Ígor Tamm (Premio Nobel de Física en 1958) frente a su pizarra de trabajo."
+      }
+    },
+    {
+      "id": "hito-1940",
+      "anio": "1940",
+      "titulo": "Descubrimiento de la Fisión Espontánea del Uranio",
+      "categoria": "Teoría Fundamental",
+      "lugar": "Instituto Físico-Técnico de Leningrado",
+      "protagonistas": "Gueorgui Fliórov y Konstantín Petrzhak",
+      "resumen": "Utilizando cámaras de ionización de altísima sensibilidad en la estación subterránea del metro Dínamo de Moscú (para aislar los rayos cósmicos), demostraron que los núcleos pesados de uranio pueden fisionarse por sí mismos sin ser bombardeados por neutrones externos."
+    },
+    {
+      "id": "hito-1954",
+      "anio": "1954",
+      "titulo": "Central Nuclear de Óbninsk: Primera Red Eléctrica Civil",
+      "categoria": "Energía Civil",
+      "lugar": "Óbninsk, Óblast de Kaluga",
+      "protagonistas": "Nikolái Dollezhál, Dmitri Blojíntsev e Ígor Kurchátov",
+      "resumen": "El 27 de junio de 1954, el reactor AM-1 ('Átomo Pacífico') conectó por primera vez en la historia de la humanidad una central nuclear a una red eléctrica comercial y doméstica, inaugurando el uso civil de la energía atómica.",
+      "adjunto": {
+        "codigoArchivo": "FOTO-OBN-1954",
+        "ruta": "./assets/img/hitos/1954-obninsk.jpg",
+        "pieFoto": "Nave principal y cubierta superior del reactor AM-1 en la Central Nuclear de Óbninsk (1954)."
+      }
+    },
+    {
+      "id": "hito-1957-dubna",
+      "anio": "1957",
+      "titulo": "Sincrofasotrón de Dubná y Cooperación Internacional",
+      "categoria": "Aceleradores y Síntesis",
+      "lugar": "Instituto Central de Investigaciones Nucleares (JINR), Dubná",
+      "protagonistas": "Vladímir Véksler",
+      "resumen": "Basado en el principio de estabilidad de fase formulado por Véksler, Dubná puso en marcha el acelerador de protones más potente de su época (10 GeV) con un electroimán de 36.000 toneladas, consolidando una ciudad científica abierta a investigadores de múltiples países.",
+      "adjunto": {
+        "codigoArchivo": "FOTO-JINR-1957",
+        "ruta": "./assets/img/hitos/1957-sincrofasotron.jpg",
+        "pieFoto": "Anillo magnético de 36.000 toneladas del Sincrofasotrón en el JINR de Dubná."
+      }
+    },
+    {
+      "id": "hito-1957-lenin",
+      "anio": "1957",
+      "titulo": "Botadura del Rompehielos Nuclear 'Lenin'",
+      "categoria": "Energía Civil",
+      "lugar": "Astilleros del Almirantazgo, Leningrado",
+      "protagonistas": "Anatoli Aleksándrov e Ígor Afrikántov",
+      "resumen": "Primer buque de superficie propulsado por energía nuclear en el mundo. Permitió mantener abierta la Ruta Marítima del Norte en el Ártico durante décadas sin depender de reabastecimiento continuo de combustibles fósiles.",
+      "adjunto": {
+        "codigoArchivo": "FOTO-LENIN-1957",
+        "ruta": "./assets/img/hitos/1957-rompehielos-lenin.jpg",
+        "pieFoto": "El rompehielos nuclear Lenin navegando sobre la banquisa del océano Ártico."
+      }
+    },
+    {
+      "id": "hito-1964-2006",
+      "anio": "1964–2006",
+      "titulo": "Síntesis de Elementos Superpesados en Dubná",
+      "categoria": "Aceleradores y Síntesis",
+      "lugar": "Laboratorio Fliórov de Reacciones Nucleares, Dubná",
+      "protagonistas": "Gueorgui Fliórov y Yuri Oganesián",
+      "resumen": "Mediante haces de iones pesados acelerados, los físicos de Dubná sintetizaron y confirmaron los elementos más pesados conocidos en la tabla periódica (desde el 104 hasta el 118), dando nombre oficial al Dubnio (105), Flerovio (114), Moscovio (115) y Oganesón (118).",
+      "adjunto": {
+        "codigoArchivo": "FOTO-FLNR-1999",
+        "ruta": "./assets/img/hitos/1999-dubna-superpesados.jpg",
+        "pieFoto": "Acelerador ciclotrón de iones pesados en el Laboratorio Fliórov de Reacciones Nucleares (Dubná)."
+      }
+    }
+  ]
+}
