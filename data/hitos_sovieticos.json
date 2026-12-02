@@ -27,12 +27,7 @@
       "categoria": "Teoría Fundamental",
       "lugar": "Instituto de Física Lébedev (FIAN), Moscú",
       "protagonistas": "Ígor Tamm e Iliá Frank",
-      "resumen": "Ígor Tamm e Iliá Frank desarrollaron la explicación electrodinámica clásica y cuántica del efecto Vavílov-Cherenkov, demostrando cómo una partícula cargada que viaja más rápido que la luz en un medio dieléctrico emite radiación coherente. Tamm lideró además investigaciones fundamentales sobre confinamiento magnético de plasma.",
-      "adjunto": {
-        "codigoArchivo": "FOTO-TAMM-1958",
-        "ruta": "./assets/img/hitos/1940-fliorov-petrzhak.jpg",
-        "pieFoto": "El físico teórico Ígor Tamm (Premio Nobel de Física en 1958) frente a su pizarra de trabajo."
-      }
+      "resumen": "Ígor Tamm e Iliá Frank desarrollaron la explicación electrodinámica clásica y cuántica del efecto Vavílov-Cherenkov, demostrando cómo una partícula cargada que viaja más rápido que la luz en un medio dieléctrico emite radiación coherente. Tamm lideró además investigaciones fundamentales sobre confinamiento magnético de plasma."
     },
     {
       "id": "hito-1940",
@@ -41,7 +36,12 @@
       "categoria": "Teoría Fundamental",
       "lugar": "Instituto Físico-Técnico de Leningrado",
       "protagonistas": "Gueorgui Fliórov y Konstantín Petrzhak",
-      "resumen": "Utilizando cámaras de ionización de altísima sensibilidad en la estación subterránea del metro Dínamo de Moscú (para aislar los rayos cósmicos), demostraron que los núcleos pesados de uranio pueden fisionarse por sí mismos sin ser bombardeados por neutrones externos."
+      "resumen": "Utilizando cámaras de ionización de altísima sensibilidad en la estación subterránea del metro Dínamo de Moscú (para aislar los rayos cósmicos), demostraron que los núcleos pesados de uranio pueden fisionarse por sí mismos sin ser bombardeados por neutrones externos.",
+      "adjunto": {
+        "codigoArchivo": "FOTO-FLIOROV-1940",
+        "ruta": "./assets/img/hitos/1940-fliorov-petrzhak.jpg",
+        "pieFoto": "Registro histórico del equipo de física nuclear soviética; Gueorgui Fliórov y Konstantín Petrzhak descubrieron la fisión espontánea del uranio-238 en 1940."
+      }
     },
     {
       "id": "hito-1954",
@@ -88,11 +88,11 @@
     {
       "id": "hito-1964-2006",
       "anio": "1964–2006",
-      "titulo": "Síntesis de Elementos Superpesados en Dubná",
+      "titulo": "Contribución de Dubná a los Elementos Superpesados (Z = 104–118)",
       "categoria": "Aceleradores y Síntesis",
-      "lugar": "Laboratorio Fliórov de Reacciones Nucleares, Dubná",
+      "lugar": "Laboratorio Fliórov de Reacciones Nucleares, Dubná (en colaboración con LLNL/ORNL)",
       "protagonistas": "Gueorgui Fliórov y Yuri Oganesián",
-      "resumen": "Mediante haces de iones pesados acelerados, los físicos de Dubná sintetizaron y confirmaron los elementos más pesados conocidos en la tabla periódica (desde el 104 hasta el 118), dando nombre oficial al Dubnio (105), Flerovio (114), Moscovio (115) y Oganesón (118).",
+      "resumen": "Mediante haces de iones pesados acelerados (como Calcio-48), el JINR de Dubná lideró descubrimientos y co-descubrimientos clave en la región de los elementos superpesados (104 a 118), compartiendo la exploración de la tabla periódica con centros como Berkeley (LBNL) y Darmstadt (GSI). Sus aportes fueron reconocidos oficialmente en los nombres Dubnio (105), Flerovio (114), Moscovio (115) y Oganesón (118).",
       "adjunto": {
         "codigoArchivo": "FOTO-FLNR-1999",
         "ruta": "./assets/img/hitos/1999-dubna-superpesados.jpg",

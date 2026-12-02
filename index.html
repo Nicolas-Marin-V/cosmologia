@@ -112,7 +112,7 @@
           <p class="text-base text-[var(--text-secondary)]" x-text="ui.secciones.fundamentos.introduccion"></p>
         </div>
 
-        <!-- Selector de Tipos de Radiación -->
+        <!-- Selector de Tipos de Radiación Nuclear (Alfa, Beta, Gamma, Neutrones) -->
         <div class="space-y-4">
           <p class="font-bold text-sm uppercase tracking-wider" x-text="ui.secciones.fundamentos.etiquetaSelector"></p>
           <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
@@ -202,7 +202,6 @@
                     :stroke="tipoActivo.colorHaz"
                     stroke-width="6"
                     stroke-dasharray="9 4"
-                    :class="tipoActivo.id === 'cherenkov' ? 'cherenkov-glow' : ''"
                   />
 
                   <circle
@@ -223,7 +222,38 @@
           </div>
         </template>
 
-        <!-- Magnitudes Dosimétricas del Sistema Internacional (ARREGLADO) -->
+        <!-- Bloque Reubicado: Radiación Vavílov-Cherenkov (Fenómeno Óptico en Medios Dieléctricos) -->
+        <div x-show="radiacion && radiacion.cherenkov" class="brutal-card p-6 space-y-4 border-l-8 border-[#0066CC]">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="gold-tag px-2.5 py-0.5 text-xs uppercase" x-text="radiacion.cherenkov.sello"></span>
+            <span class="text-xs font-bold text-[#0066CC]" x-text="radiacion.cherenkov.protagonistas"></span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <div class="lg:col-span-8 space-y-3">
+              <h3 class="text-xl sm:text-2xl font-bold uppercase" x-text="radiacion.cherenkov.titulo"></h3>
+              <p class="text-sm sm:text-base text-[var(--text-secondary)] leading-relaxed" x-text="radiacion.cherenkov.descripcion"></p>
+              <p class="text-xs font-bold border-t border-[var(--border-subtle)] pt-2">
+                <span class="text-[var(--soviet-red)] uppercase">Aplicación Experimental: </span>
+                <span x-text="radiacion.cherenkov.aplicacion"></span>
+              </p>
+            </div>
+
+            <div class="lg:col-span-4 brutal-card-subtle p-4 space-y-3 bg-[#E5DEC9] text-[#181715]">
+              <div class="text-[10px] font-bold uppercase text-[#0066CC]">Relación de Ángulo de Cono:</div>
+              <code class="block font-bold text-sm border-b border-neutral-400 pb-2" x-text="radiacion.cherenkov.ecuacion"></code>
+              <svg viewBox="0 0 240 110" class="w-full h-auto" role="img" aria-label="Cono de luz Vavílov-Cherenkov">
+                <rect x="0" y="0" width="240" height="110" fill="#0B192C" />
+                <polygon points="185,55 45,15 45,95" fill="rgba(0, 140, 255, 0.35)" stroke="#38BDF8" stroke-width="1.5" />
+                <line x1="20" y1="55" x2="185" y2="55" stroke="#FFD900" stroke-width="2.5" stroke-dasharray="5 3" />
+                <circle cx="185" cy="55" r="5" fill="#FFD900" />
+                <text x="120" y="102" text-anchor="middle" fill="#BAE6FD" font-size="9" font-weight="bold">CONO ÓPTICO EN AGUA (n ≈ 1.33)</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Magnitudes Dosimétricas del Sistema Internacional -->
         <div x-show="radiacion && radiacion.magnitudes" class="brutal-card p-6 space-y-4">
           <h3 class="text-lg font-bold uppercase border-b-2 border-[var(--soviet-gold-ink)] pb-1">
             Magnitudes Físicas y Dosimétricas (Sistema Internacional)

@@ -22,7 +22,7 @@
       "id": "mag-sv",
       "simbolo": "Sv",
       "nombre": "Sievert (Dosis Equivalente)",
-      "definicion": "Evalúa el daño biológico real en tejidos humanos multiplicando los Grays por el factor de ponderación de cada radiación (WR = 1 para gamma/beta; WR = 20 para partículas alfa)."
+      "definicion": "Evalúa el daño biológico real en tejidos humanos multiplicando los Grays por el factor de ponderación de cada radiación (WR = 1 para gamma/beta; WR = 5–20 para neutrones; WR = 20 para partículas alfa)."
     }
   ],
   "tipos": [
@@ -69,18 +69,26 @@
       "ejemploIsotopo": "Cobalto-60 / Tecnecio-99m"
     },
     {
-      "id": "cherenkov",
-      "simbolo": "ν > c/n",
-      "nombre": "Radiación Vavílov-Cherenkov",
-      "ecuacion": "cos θ = 1 / (β · n)   [donde β = v/c > 1/n]",
-      "energiaTipica": "2 a 5 eV (espectro visible azul-violeta y UV)",
-      "naturaleza": "Frente de onda electromagnético coherente emitido por polarización asimétrica de un medio dieléctrico",
-      "carga": "Fotones visibles / UV",
-      "alcanceAire": "Solo ocurre en medios transparentes con índice de refracción n > 1",
+      "id": "neutrones",
+      "simbolo": "¹₀n",
+      "nombre": "Radiación Neutrónica",
+      "ecuacion": "²³⁵₉₂U + ¹₀n → Fragmentos de fisión + 2–3 ¹₀n (≈ 2 MeV)",
+      "energiaTipica": "0.025 eV (térmicos) a > 10 MeV (rápidos)",
+      "naturaleza": "Neutrón libre emitido en procesos de fisión nuclear, fusión o reacciones (α, n)",
+      "carga": "0 (neutra)",
+      "alcanceAire": "Decenas a cientos de metros",
       "detenidaEn": 4,
-      "colorHaz": "#0066CC",
-      "descripcion": "Descubierta en Leningrado en 1934 por Pável Cherenkov y Serguéi Vavílov, y formulada teóricamente por Iliá Frank e Ígor Tamm. Cuando una partícula beta viaja en agua (n ≈ 1.33) más rápido que c/n (≈ 0.75c), emite un cono de luz azul intensa característico de las piscinas de reactores nucleares.",
-      "ejemploIsotopo": "Reactores de piscina (ej. Óbninsk / IRT-2000)"
+      "colorHaz": "#1565C0",
+      "descripcion": "Al carecer de carga eléctrica, no interactúa con la nube electrónica y atraviesa el papel, el aluminio e incluso el plomo con facilidad. Para detenerla se necesitan materiales ricos en núcleos ligeros (hidrógeno) como agua, parafina u hormigón borado que frenen los neutrones por choque elástico antes de capturarlos.",
+      "ejemploIsotopo": "Núcleo de reactor de fisión / Fuentes Am-Be / Californio-252"
     }
-  ]
+  ],
+  "cherenkov": {
+    "sello": "FENÓMENO ÓPTICO EN MEDIOS DIELÉCTRICOS (NO NUCLEAR DIRECTO)",
+    "titulo": "Radiación Vavílov-Cherenkov (ν > c/n)",
+    "ecuacion": "cos θ = 1 / (β · n)   [donde β = v/c > 1/n]",
+    "protagonistas": "Pável Cherenkov, Serguéi Vavílov, Iliá Frank e Ígor Tamm (FIAN, 1934–1937)",
+    "descripcion": "A diferencia de las emisiones α, β, γ y neutrónica, la radiación Vavílov-Cherenkov no surge del interior del núcleo atómico, sino de la respuesta electromagnética del medio dieléctrico circundante. Cuando una partícula cargada ultrarrelativista (como un electrón beta) atraviesa agua (n ≈ 1.33) a una velocidad superior a la velocidad de fase de la luz en ese medio (c/n ≈ 0.75c), polariza asimétricamente las moléculas y genera un cono coherente de luz azul-violeta análogo a la onda de choque supersónica.",
+    "aplicacion": "Es el resplandor azul característico de las piscinas de reactores nucleares y el principio físico de los detectores Cherenkov en física de altas energías y astrofísica de neutrinos."
+  }
 }

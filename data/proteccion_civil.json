@@ -11,7 +11,7 @@
         "titulo": "Ingerir un plátano (Potasio-40 natural)",
         "estado": "INOCUO • FONDO NATURAL",
         "nivelRiesgo": 1,
-        "comparacion": "Equivale a 10 minutos de radiación de fondo natural terrestre. El isótopo natural K-40 presente en alimentos ricos en potasio se elimina homeostáticamente sin acumularse."
+        "comparacion": "Equivale a unos 22 minutos de radiación de fondo natural terrestre promedio (2.4 mSv/año ≈ 0.0046 µSv/min). El isótopo natural K-40 presente en alimentos ricos en potasio se regula homeostáticamente en el organismo sin acumularse."
       },
       {
         "id": "dosis-rx",
@@ -19,7 +19,7 @@
         "titulo": "Radiografía de tórax o vuelo transatlántico",
         "estado": "INOCUO • USO DIAGNÓSTICO",
         "nivelRiesgo": 2,
-        "comparacion": "Un vuelo de 8 horas a 11 km de altitud expone al pasajero a ≈ 0.04 mSv de rayos cósmicos, equivalente a dos radiografías simples de tórax."
+        "comparacion": "Un vuelo de 8 horas a 11 km de altitud expone al pasajero a ≈ 0.04 mSv de rayos cósmicos, equivalente a unas dos radiografías simples de tórax."
       },
       {
         "id": "dosis-anual",
@@ -33,7 +33,7 @@
         "id": "dosis-tac",
         "valor": "10 a 20 mSv",
         "titulo": "Tomografía computarizada (TAC) de cuerpo completo",
-        "estado": "BAJO • SUPERVISION MÉDICA",
+        "estado": "BAJO • SUPERVISIÓN MÉDICA",
         "nivelRiesgo": 4,
         "comparacion": "Equivale a entre 4 y 8 años de radiación de fondo natural recibidos en segundos. No produce síntomas clínicos inmediatos; los mecanismos celulares reparan el ADN."
       },
@@ -43,7 +43,7 @@
         "titulo": "Umbral mínimo con incremento estadístico detectable",
         "estado": "PRECAUCIÓN • LÍMITE DE EMERGENCIA",
         "nivelRiesgo": 5,
-        "comparacion": "Por debajo de 100 mSv en exposición aguda no se observan síntomas clínicos agudos. Es el límite máximo permitido para personal de rescate en emergencias radiológicas."
+        "comparacion": "Por debajo de 100 mSv en exposición aguda no se observan síntomas clínicos agudos. Es el límite máximo de referencia para personal de rescate en emergencias radiológicas."
       },
       {
         "id": "dosis-aguda-leve",
